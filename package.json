@@ -22,7 +22,7 @@
     "vue": "^3.5.46"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "@types/sortablejs": "^1.15.9",
     "@vitejs/plugin-vue": "^6.0.10",
     "oxfmt": "^0.79.0",
